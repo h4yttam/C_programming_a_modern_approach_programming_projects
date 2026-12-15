@@ -1,0 +1,11 @@
+# Ignore everything by default (including extensionless Linux binaries)
+*
+
+# Allow directories, C files, Markdown, images, and .gitignore
+!*/
+!*.c
+!*.h
+!*.md
+!*.jpg
+!*.png
+!.gitignore
