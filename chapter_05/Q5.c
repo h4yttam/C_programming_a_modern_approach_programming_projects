@@ -1,9 +1,10 @@
 #include <stdio.h>
 int main (void){
     float tax , amount ;
-    printf("Enter amout of taxable income :$");
+    printf("Enter amount of taxable income :$");
     scanf("%f",&amount );
 
+    if (amount >= 0 ){
     if ( amount <= 750.00f){
         tax = 0.01f * amount ;
     }
@@ -23,7 +24,11 @@ int main (void){
         tax = 230.00 + 0.06 * (amount-7000.00f);
 
     printf("The tax due is :$%.2f \n",tax);
+}
 
-    return 0;
+    else    
+        printf("Please enter a valid amount!\n");
+
+return 0;
 }
 
